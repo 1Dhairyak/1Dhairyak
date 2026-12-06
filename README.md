@@ -15,7 +15,7 @@
 
 <table><tr>
 <td valign="top" width="70%">I build full-stack cloud systems by day and play story-driven games by night.<br/><br/><b>Focus:</b> `Java / Spring Boot` · `AWS / Azure` · `C++ / DSA`<br/><br/><sub>Cloud-native backends, serverless architectures, and distributed systems that hold up under load.</sub></td>
-<td valign="top"><code>LIVE SIGNAL</code><br/><br/><b>28</b> repositories<br/><b>1,732</b> contributions<br/><b>338</b> active days<br/><b>10</b> languages</td>
+<td valign="top"><code>LIVE SIGNAL</code><br/><br/><b>28</b> repositories<br/><b>1,737</b> contributions<br/><b>339</b> active days<br/><b>10</b> languages</td>
 </tr></table>
 
 <p align="center">✦ ─────────────── ✦</p>
@@ -56,7 +56,7 @@
 
 <img src="assets/trail.svg" width="100%" alt="Contribution activity for the past year" />
 
-<p align="center"><sub>205 day current streak · 338 active days</sub></p>
+<p align="center"><sub>206 day current streak · 339 active days</sub></p>
 
 <p align="center">✦ ─────────────── ✦</p>
 
